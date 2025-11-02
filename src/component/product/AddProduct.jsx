@@ -1,4 +1,3 @@
-// src/components/AddProduct.jsx
 import React, { useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { addproduct } from "../../redux/productreducer/productslice";

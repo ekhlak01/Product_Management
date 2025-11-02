@@ -50,8 +50,10 @@
   align-items: center;
   list-style: none;
   gap: 40px;
-  margin-right: 200px;
+  margin-right: 100px;
   margin-top: 12px;
+  margin-left: 100px;
+  
 }
 
 .navbar .part2 ul li a {
@@ -63,6 +65,8 @@
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
     'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     margin: 10px;
+    margin-left: 50px;
+    
 }
 
 .navbar .part2 ul li a:hover {
@@ -107,4 +111,47 @@
   .navbar .part2 ul li a {
     font-size: 16px;
   }
+}
+
+
+body {
+  background-color: #f8f9fa;
+  color: #212529;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+
+body.dark {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+
+body.dark .navbar {
+  background: linear-gradient(90deg, #111, #333);
+}
+
+body.dark a {
+  color: #ddd;
+}
+
+body.dark .title-link:hover,
+body.dark .navbar .part2 ul li a:hover {
+  color: #fff;
+}
+
+
+.theme-toggle-btn {
+  background: transparent;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 6px 12px;
+  cursor: pointer;
+  color: inherit;
+  transition: 0.3s;
+  margin-right: 100px;
+}
+
+.theme-toggle-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
 }
