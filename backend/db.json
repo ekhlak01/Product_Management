@@ -1,0 +1,102 @@
+{
+  "product": [
+    {
+      "id": "1",
+      "title": "Laptop",
+      "price": 59999,
+      "catageory": "Electronics",
+      "description": "High Performance Laptop",
+      "image": "https://images.unsplash.com/photo-1618424181497-157f25b6ddd5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170"
+    },
+    {
+      "id": "2",
+      "title": "Mobile",
+      "price": 29999,
+      "catageory": "Electronics",
+      "description": "This is 5G Mobile Model Iphone 13",
+      "image": "https://media.istockphoto.com/id/1341551474/photo/newly-released-iphone-13-starlight-color-mockup-set-with-back-and-front-angles.jpg?s=612x612&w=0&k=20&c=OhrwXHvpyo4-BpoGfUGuVFCUNFubTBS4TXISHGDk3B8="
+    },
+    {
+      "title": "Camra",
+      "price": 109999,
+      "image": "https://cdn.pixabay.com/photo/2014/11/22/00/51/camera-541213_1280.jpg",
+      "catageory": "Electronics",
+      "description": "High Quality and Hing Performance",
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "title": "Watch",
+      "price": 2999,
+      "catageory": "Electronics",
+      "description": "Smart Watch with Water Proof",
+      "image": "https://cdn.pixabay.com/photo/2017/07/31/21/59/apple-2561475_1280.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Headphone",
+      "price ": 5999,
+      "catageory": "Electronics",
+      "description": "Blootooth , Model No ibc 209, apple",
+      "image": "https://cdn.pixabay.com/photo/2020/05/14/09/54/earphones-5193970_1280.jpg"
+    },
+    {
+      "id": "6",
+      "title": "Earphone",
+      "price ": 599,
+      "catageory": "Electronics",
+      "description": "Ear Phone , Model No ibc 209, apple",
+      "image": "https://cdn.pixabay.com/photo/2018/11/02/05/17/headphones-3789599_1280.jpg"
+    },
+    {
+      "id": "7",
+      "title": "Box",
+      "price ": 6555,
+      "catageory": "Electronics",
+      "description": "Box , Model No ibc 209, JBL",
+      "image": "https://cdn.pixabay.com/photo/2020/04/22/12/11/brand-5077789_1280.jpg"
+    },
+    {
+      "id": "Car",
+      "title": "Headphone",
+      "price ": 5999887,
+      "catageory": "Electronics",
+      "description": "Car , Model No ibc 209s, Mahindra",
+      "image": "https://cdn.pixabay.com/photo/2019/11/12/23/36/mercedes-eqc-4622242_1280.jpg"
+    },
+    {
+      "id": "9",
+      "title": "Projextor",
+      "price ": 59992,
+      "catageory": "Electronics",
+      "description": "Projector, Model No ibc 209, Epson",
+      "image": "https://cdn.pixabay.com/photo/2022/02/11/13/16/technology-7007329_1280.jpg"
+    },
+    {
+      "id": "10",
+      "title": "Filter",
+      "price ": 11999,
+      "catageory": "Electronics",
+      "description": "Filter, Model No ibc 209, Kentaaro",
+      "image": "https://cdn.pixabay.com/photo/2021/09/14/06/42/coffee-6623150_1280.jpg"
+    },
+    {
+      "id": "11",
+      "title": "Bike",
+      "price ": 5999,
+      "catageory": "Electronics",
+      "description": "Electriv  , Model No ibc 209, Aether",
+      "image": "https://cdn.pixabay.com/photo/2017/09/05/23/07/grossglockner-2719602_1280.jpg"
+    }
+  ],
+  "cart": [
+    {
+      "id": "2",
+      "title": "Mobile",
+      "price": 29999,
+      "image": "https://media.istockphoto.com/id/1341551474/photo/newly-released-iphone-13-starlight-color-mockup-set-with-back-and-front-angles.jpg?s=612x612&w=0&k=20&c=OhrwXHvpyo4-BpoGfUGuVFCUNFubTBS4TXISHGDk3B8=",
+      "catageory": "Electronics",
+      "description": "This is 5G Mobile Model Iphone 13"
+    }
+  ]
+}
